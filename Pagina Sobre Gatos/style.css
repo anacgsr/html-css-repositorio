@@ -1,0 +1,31 @@
+body {
+    background: linear-gradient(to top, #dfc2c4, #f5e0e1);
+    height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    color: #FFCFD2;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+    text-align: center;
+    color: #FDE4CF;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+h3 {
+    padding: 10px;
+    color: black;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.pelagem {
+    display: flex;
+}
+
+.pelagem-item {
+    margin: 40px;
+    padding: 10px;
+}
